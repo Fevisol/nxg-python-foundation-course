@@ -7,7 +7,7 @@
 - **LinkedIn Profile:** [Feven Solomon]()
 - **Institution:** NXG Tech Academy
 - **Course:** Python Foundation
-- **Duration:** 8 Weeks
+
 
 ---
 
