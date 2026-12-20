@@ -44,8 +44,8 @@ print("\nTotal Available Courses:", len(courses))
 
 
 # Create a list of five student scores
-scores = [85, 92, 78, 88, 95]
-
+scores = input("Please enter the score separated by comma:").split(",")
+scores = int(scores)
 # Display student scores
 print("\nStudent Scores:", scores)
 
